@@ -1,6 +1,6 @@
 # HappiPaw Asset Management System - Deployment Guide
 
-This guide will walk you through deploying your HappiPaw Asset Management System using Vercel for hosting and optionally Supabase for backend data persistence.
+This guide will walk you through deploying your HappiPaw Operation Management System using Vercel for hosting and optionally Supabase for backend data persistence.
 
 ## Table of Contents
 - [Quick Deploy to Vercel (Frontend Only)](#quick-deploy-to-vercel-frontend-only)

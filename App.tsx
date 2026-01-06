@@ -6,6 +6,7 @@ import { AddAssetModal } from './components/AddAssetModal';
 import { AssetTable } from './components/AssetTable';
 import { AuditLog as AuditLogComponent } from './components/AuditLog';
 import { QRCodeModal } from './components/QRCodeModal';
+import { Footer } from './components/Footer';
 import { updateAssetValue } from './utils/depreciation';
 import { generateQRCode } from './utils/qrcode';
 import logo from 'figma:asset/efe858dbe86b0fbf6fd59a6b80191c29ccdfc404.png';
@@ -160,7 +161,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-pink-50">
+    <div className="min-h-screen bg-pink-50 flex flex-col">
       {/* Header */}
       <header className="bg-white shadow-sm border-b border-pink-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
@@ -169,7 +170,7 @@ export default function App() {
               <img src={logo} alt="HappiPaw Pet Care" className="h-16 mr-4" />
               <div>
                 <h1 className="text-3xl font-semibold text-gray-900">
-                  HappiPaw Asset Management
+                  HappiPaw Operation Management
                 </h1>
                 <p className="text-sm text-gray-500 mt-1">Grooming • Health Care • Accessories</p>
               </div>
@@ -276,6 +277,9 @@ export default function App() {
           onClose={() => setSelectedAssetForQR(null)}
         />
       )}
+
+      {/* Footer */}
+      <Footer />
     </div>
   );
 }
